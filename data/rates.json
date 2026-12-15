@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-14T16:02:30.745Z",
+  "updatedAt": "2026-12-15T20:41:14.172Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -11,47 +11,52 @@
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
       "status": "live",
-      "fetchedAt": "2026-12-14T16:00:58.672Z",
+      "fetchedAt": "2026-12-15T20:39:22.454Z",
       "rates": [
         {
           "tenure": "7 days to 45 days",
           "general": 3.05,
-          "senior": 3.05
+          "senior": 3.55
         },
         {
-          "tenure": "46 days to 179 days",
-          "general": 4.9,
-          "senior": 4.9
+          "tenure": "46 days to 90 days",
+          "general": 5,
+          "senior": 5.5
+        },
+        {
+          "tenure": "91 days to 179 days",
+          "general": 5.2,
+          "senior": 5.7
         },
         {
           "tenure": "180 days to 210 days",
           "general": 5.65,
-          "senior": 5.65
+          "senior": 6.15
         },
         {
           "tenure": "211 days to less than 1 year",
           "general": 5.9,
-          "senior": 5.9
+          "senior": 6.4
         },
         {
           "tenure": "1 Year to less than 2 years",
-          "general": 6.25,
-          "senior": 6.25
+          "general": 6.5,
+          "senior": 7
         },
         {
           "tenure": "2 years to less than 3 years",
-          "general": 6.45,
-          "senior": 6.4
+          "general": 6.65,
+          "senior": 7.15
         },
         {
           "tenure": "3 years to less than 5 years",
           "general": 6.3,
-          "senior": 6.3
+          "senior": 6.8
         },
         {
           "tenure": "5 years and up to 10 years",
           "general": 6.05,
-          "senior": 6.05
+          "senior": null
         }
       ]
     },
@@ -60,7 +65,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-14T16:01:09.668Z",
+      "fetchedAt": "2026-12-15T20:39:32.420Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -224,7 +229,7 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-14T16:01:48.898Z",
+      "fetchedAt": "2026-12-15T20:40:11.764Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
@@ -327,9 +332,8 @@
       "id": "pnb",
       "name": "Punjab National Bank",
       "source": "https://www.pnbindia.in/interest-rates-deposit.html",
-      "status": "stale",
-      "error": "page.goto: net::ERR_CERT_DATE_INVALID at https://www.pnbindia.in/interest-rates-deposit.html\nCall log:\n  - navigating to \"https://www.pnbindia.in/interest-rates-deposit.html\", waiting until \"domcontentloaded\"\n",
-      "fetchedAt": "2026-12-05T09:30:01.445Z",
+      "status": "live",
+      "fetchedAt": "2026-12-15T20:40:16.080Z",
       "rates": [
         {
           "tenure": "7 to 14 Days",
