@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-16T12:44:41.623Z",
+  "updatedAt": "2026-12-17T07:36:06.871Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -10,7 +10,8 @@
       "id": "sbi",
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-      "status": "live",
+      "status": "stale",
+      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits\", waiting until \"domcontentloaded\"\n",
       "fetchedAt": "2026-12-16T12:42:04.080Z",
       "rates": [
         {
@@ -65,7 +66,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-16T12:42:12.959Z",
+      "fetchedAt": "2026-12-17T07:33:09.994Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -229,7 +230,7 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-16T12:42:52.448Z",
+      "fetchedAt": "2026-12-17T07:33:46.335Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
@@ -254,17 +255,17 @@
         {
           "tenure": "61 - 90 Days",
           "general": 4.5,
-          "senior": 6.75
+          "senior": 6.85
         },
         {
           "tenure": "91 Days",
           "general": 5.25,
-          "senior": 6.75
+          "senior": 7
         },
         {
           "tenure": "92 Days - 120 Days",
           "general": 5.5,
-          "senior": 6.75
+          "senior": 7
         },
         {
           "tenure": "121 Days - 179 Days",
@@ -332,7 +333,8 @@
       "id": "pnb",
       "name": "Punjab National Bank",
       "source": "https://www.pnbindia.in/interest-rates-deposit.html",
-      "status": "live",
+      "status": "stale",
+      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.pnbindia.in/interest-rates-deposit.html\", waiting until \"domcontentloaded\"\n",
       "fetchedAt": "2026-12-16T12:42:55.706Z",
       "rates": [
         {
