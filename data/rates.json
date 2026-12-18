@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-17T07:36:06.871Z",
+  "updatedAt": "2026-12-18T06:58:27.955Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -10,9 +10,8 @@
       "id": "sbi",
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-      "status": "stale",
-      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits\", waiting until \"domcontentloaded\"\n",
-      "fetchedAt": "2026-12-16T12:42:04.080Z",
+      "status": "live",
+      "fetchedAt": "2026-12-18T06:55:50.652Z",
       "rates": [
         {
           "tenure": "7 days to 45 days",
@@ -66,7 +65,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-17T07:33:09.994Z",
+      "fetchedAt": "2026-12-18T06:56:01.455Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -230,7 +229,7 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-17T07:33:46.335Z",
+      "fetchedAt": "2026-12-18T06:56:39.052Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
@@ -333,9 +332,8 @@
       "id": "pnb",
       "name": "Punjab National Bank",
       "source": "https://www.pnbindia.in/interest-rates-deposit.html",
-      "status": "stale",
-      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.pnbindia.in/interest-rates-deposit.html\", waiting until \"domcontentloaded\"\n",
-      "fetchedAt": "2026-12-16T12:42:55.706Z",
+      "status": "live",
+      "fetchedAt": "2026-12-18T06:56:42.339Z",
       "rates": [
         {
           "tenure": "7 to 14 Days",
@@ -359,28 +357,28 @@
         },
         {
           "tenure": "180 to 270 Days",
-          "general": 6,
-          "senior": 6.5
+          "general": 6.25,
+          "senior": 6.75
         },
         {
           "tenure": "271 Days to 302 Days",
-          "general": 6,
-          "senior": 6.5
+          "general": 6.4,
+          "senior": 6.9
         },
         {
           "tenure": "303 Days",
-          "general": 5.95,
-          "senior": 6.45
+          "general": 6.35,
+          "senior": 6.85
         },
         {
           "tenure": "304 Days to <1 Year",
-          "general": 6,
-          "senior": 6.5
+          "general": 6.4,
+          "senior": 6.9
         },
         {
           "tenure": "1 Year",
-          "general": 6.25,
-          "senior": 6.75
+          "general": 6.5,
+          "senior": 7
         },
         {
           "tenure": ">1 Year to 443 Days",
@@ -389,8 +387,8 @@
         },
         {
           "tenure": "444 Days",
-          "general": 6.7,
-          "senior": 7.2
+          "general": 6.85,
+          "senior": 7.35
         },
         {
           "tenure": "445 Days to 679 Days",
@@ -399,8 +397,8 @@
         },
         {
           "tenure": "680 Days",
-          "general": 6.8,
-          "senior": 7.3
+          "general": 7,
+          "senior": 7.5
         },
         {
           "tenure": "681 Days to 2 years",
@@ -430,7 +428,7 @@
         {
           "tenure": ">5 Years to 10 Years",
           "general": 6,
-          "senior": 6.75
+          "senior": 6.6
         }
       ]
     },
