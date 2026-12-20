@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-19T06:44:10.684Z",
+  "updatedAt": "2026-12-20T06:52:01.443Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -10,9 +10,8 @@
       "id": "sbi",
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
-      "status": "stale",
-      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits\", waiting until \"domcontentloaded\"\n",
-      "fetchedAt": "2026-12-18T06:55:50.652Z",
+      "status": "live",
+      "fetchedAt": "2026-12-20T06:49:57.894Z",
       "rates": [
         {
           "tenure": "7 days to 45 days",
@@ -66,7 +65,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-19T06:42:27.922Z",
+      "fetchedAt": "2026-12-20T06:50:07.081Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -230,7 +229,7 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-19T06:43:04.304Z",
+      "fetchedAt": "2026-12-20T06:50:44.100Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
@@ -334,7 +333,7 @@
       "name": "Punjab National Bank",
       "source": "https://www.pnbindia.in/interest-rates-deposit.html",
       "status": "live",
-      "fetchedAt": "2026-12-19T06:43:07.588Z",
+      "fetchedAt": "2026-12-20T06:50:47.369Z",
       "rates": [
         {
           "tenure": "7 to 14 Days",
