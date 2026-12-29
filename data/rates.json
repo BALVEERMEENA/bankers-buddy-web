@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-28T08:35:21.009Z",
+  "updatedAt": "2026-12-29T08:40:55.116Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -11,7 +11,7 @@
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
       "status": "live",
-      "fetchedAt": "2026-12-28T08:33:10.308Z",
+      "fetchedAt": "2026-12-29T08:38:46.277Z",
       "rates": [
         {
           "tenure": "7 days to 45 days",
@@ -65,7 +65,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-28T08:33:22.269Z",
+      "fetchedAt": "2026-12-29T08:38:56.977Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -75,7 +75,7 @@
         {
           "tenure": "15-29 days",
           "general": 3.75,
-          "senior": 4.25
+          "senior": 4
         },
         {
           "tenure": "30-45 days",
@@ -110,7 +110,7 @@
         {
           "tenure": "6 months 1 day <=9months",
           "general": 5.75,
-          "senior": 7.55
+          "senior": 7.2
         },
         {
           "tenure": "9 months 1 day to < 1 Year",
@@ -229,101 +229,101 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-28T08:34:00.670Z",
+      "fetchedAt": "2026-12-29T08:39:33.097Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
           "general": 3.5,
-          "senior": 4.5
+          "senior": 5
         },
         {
           "tenure": "15 - 30 Days",
           "general": 3.5,
-          "senior": 5
+          "senior": 5.5
         },
         {
           "tenure": "31 - 45 Days",
           "general": 4.25,
-          "senior": 5.25
+          "senior": 6
         },
         {
           "tenure": "46 - 60 Days",
           "general": 4.5,
-          "senior": 5.8
+          "senior": 6.25
         },
         {
           "tenure": "61 - 90 Days",
           "general": 4.5,
-          "senior": 6.85
+          "senior": 7
         },
         {
           "tenure": "91 Days",
           "general": 5.25,
-          "senior": 7
+          "senior": 7.25
         },
         {
           "tenure": "92 Days - 120 Days",
           "general": 5.5,
-          "senior": 7
+          "senior": 7.5
         },
         {
           "tenure": "121 Days - 179 Days",
           "general": 5.75,
-          "senior": 7
+          "senior": 7.6
         },
         {
           "tenure": "180 Days",
           "general": 6,
-          "senior": 7
+          "senior": 7.5
         },
         {
           "tenure": "181 Days to 270 Days",
           "general": 6,
-          "senior": 7.15
+          "senior": 7.5
         },
         {
           "tenure": "271 Days to 279 Days",
           "general": 5,
-          "senior": 5
+          "senior": 5.5
         },
         {
           "tenure": "280Days - 364 days",
-          "general": 6,
-          "senior": 7.2
+          "general": 6.15,
+          "senior": 7.5
         },
         {
           "tenure": "365 days - Less Than 15Months",
           "general": 6.6,
-          "senior": 7.3
+          "senior": 7.6
         },
         {
           "tenure": "15 months - less than 18 months",
           "general": 6.6,
-          "senior": 7.3
+          "senior": 7.6
         },
         {
           "tenure": "18 months - less than 2 Years",
-          "general": 6.55,
+          "general": 6.75,
           "senior": 7.35
         },
         {
           "tenure": "2 years and above but less than 3 years",
-          "general": 6.55,
+          "general": 7,
           "senior": 7.35
         },
         {
           "tenure": "3 years and above but less than 4 years",
-          "general": 6.25,
+          "general": 6.75,
           "senior": 7
         },
         {
           "tenure": "4 years and above but less than 5 years",
-          "general": 6.25,
+          "general": 6.75,
           "senior": 7
         },
         {
           "tenure": "5 years and above upto & inclusive of 7 years",
-          "general": 6.05,
+          "general": 6.5,
           "senior": 6.5
         }
       ]
