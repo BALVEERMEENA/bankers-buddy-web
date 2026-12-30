@@ -2,7 +2,7 @@
   "product": "fd",
   "label": "Fixed Deposit",
   "better": "higher",
-  "updatedAt": "2026-12-29T08:40:55.116Z",
+  "updatedAt": "2026-12-30T08:16:28.420Z",
   "disclaimer": "FD rates are scraped from public bank pages for general-public deposits and may lag the bank's live figures. Always confirm with the bank before acting.",
   "currency": "INR",
   "banks": [
@@ -11,7 +11,7 @@
       "name": "State Bank of India",
       "source": "https://www.sbi.co.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
       "status": "live",
-      "fetchedAt": "2026-12-29T08:38:46.277Z",
+      "fetchedAt": "2026-12-30T08:14:14.376Z",
       "rates": [
         {
           "tenure": "7 days to 45 days",
@@ -65,7 +65,7 @@
       "name": "HDFC Bank",
       "source": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit-interest-rate",
       "status": "live",
-      "fetchedAt": "2026-12-29T08:38:56.977Z",
+      "fetchedAt": "2026-12-30T08:14:24.890Z",
       "rates": [
         {
           "tenure": "7 - 14 days",
@@ -110,7 +110,7 @@
         {
           "tenure": "6 months 1 day <=9months",
           "general": 5.75,
-          "senior": 7.2
+          "senior": 6.25
         },
         {
           "tenure": "9 months 1 day to < 1 Year",
@@ -119,7 +119,7 @@
         },
         {
           "tenure": "1 Year to < 15 months",
-          "general": 6.75,
+          "general": 6.8,
           "senior": 7.8
         },
         {
@@ -158,34 +158,48 @@
       "id": "icici",
       "name": "ICICI Bank",
       "source": "https://www.icicibank.com/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-      "status": "stale",
-      "error": "no rate rows parsed",
-      "fetchedAt": "2026-08-05T00:00:00Z",
+      "status": "live",
+      "fetchedAt": "2026-12-30T08:14:28.533Z",
       "rates": [
         {
-          "tenure": "7 days to 29 days",
+          "tenure": "7 to 45 Days",
           "general": 3,
           "senior": 3.5
         },
         {
-          "tenure": "6 months to < 9 months",
+          "tenure": "46 to 90 Days",
+          "general": 4.25,
+          "senior": 4.75
+        },
+        {
+          "tenure": "91 to 184 Days",
+          "general": 4.75,
+          "senior": 5.25
+        },
+        {
+          "tenure": "185 Days to < 1 Year",
           "general": 5.75,
           "senior": 6.25
         },
         {
-          "tenure": "15 months to < 18 months",
-          "general": 7.25,
-          "senior": 7.8
+          "tenure": "1 Year to < 18 Months",
+          "general": 6.6,
+          "senior": 7.1
         },
         {
-          "tenure": "2 years to < 3 years",
-          "general": 7,
-          "senior": 7.5
+          "tenure": "18 Months to 2 Years",
+          "general": 6.65,
+          "senior": 7.15
         },
         {
-          "tenure": "5 years to 10 years",
-          "general": 6.9,
-          "senior": 7.65
+          "tenure": "3 Years 1 Day to 5 Years",
+          "general": 6.75,
+          "senior": 7.25
+        },
+        {
+          "tenure": "5 Years 1 Day to 10 Years",
+          "general": 6.75,
+          "senior": 7.25
         }
       ]
     },
@@ -229,7 +243,7 @@
       "name": "Kotak Mahindra Bank",
       "source": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
       "status": "live",
-      "fetchedAt": "2026-12-29T08:39:33.097Z",
+      "fetchedAt": "2026-12-30T08:15:01.155Z",
       "rates": [
         {
           "tenure": "7 - 14 Days",
@@ -294,7 +308,7 @@
         {
           "tenure": "365 days - Less Than 15Months",
           "general": 6.6,
-          "senior": 7.6
+          "senior": 8
         },
         {
           "tenure": "15 months - less than 18 months",
